@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lego</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <style>
+        .yes{
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 1px solid seagreen;
+            border-radius: 4px;
+            position: relative;
+            bottom: -6px;
+
+        }
+        .yes:checked{
+            background-image: url('https://cdn-icons-png.flaticon.com/512/8683/8683794.png');
+            background-size: cover;
+        }
+        .no{
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 1px solid red;
+            border-radius: 4px;
+            position: relative;
+            bottom: -6px;
+
+        }
+        .no:checked{
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_tXDlFuFygOLL6XiSUEbSkpOYkeiBnMoXNTqyTVOZ-HZP_eU2SDtpu-g&s=10');
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+<a href="#contact">Контакти</a>
+
+<section id="contact">
+    <h2>Наші контакти</h2>
+</section>
+<label> Так <input type="checkbox" name="yes" class="yes"></label>
+<label> Ні <input type="checkbox" name="no" class="no"></label>
+<hr>
+<label> Так <input type="radio" name="value" class="yes" value="yes"></label>
+<label> Ні <input type="radio" name="value" class="no" value="no"></label>
+
+
+</body>
+</html>
